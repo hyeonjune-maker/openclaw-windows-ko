@@ -16,7 +16,11 @@ For source integration, place the generated file in `src/OpenClaw.Tray.WinUI/Str
 
 ## Compatibility
 
-The [baseline](https://github.com/openclaw/openclaw-windows-node/commit/5e4d198652691f6599a2e4042ece1059898b7c25) has 4,519 matching resource keys, including 72 values identical to English. Against [dbd5bcf](https://github.com/openclaw/openclaw-windows-node/commit/dbd5bcf50ee853bef43d9fa6da582a399ca1e21f), 4,497 values can be reused. The other 240 strings stay in English pending review. Runtime layout and packaging have not been verified.
+The [current baseline](https://github.com/openclaw/openclaw-windows-node/commit/dbd5bcf50ee853bef43d9fa6da582a399ca1e21f) contains 4,737 keys. This independent edition covers all 240 new or revised strings since the preceding baseline. 54 values match English, including names and format strings. Key parity and placeholders were checked locally. Layout and packaging have not been verified.
+
+최신 기준 파일로 교체한 뒤 아래 명령을 실행하면 새로 검토할 키와 영어로 남긴 항목 수가 표시됩니다. 오류 제보에는 리소스 키와 수정 제안만 넣어 주세요.
+
+    python sync.py English.resw sample.resw
 
 For corrections, include a resource key, suggested Korean wording and UI context. Omit private messages and account details.
 
